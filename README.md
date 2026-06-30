@@ -93,7 +93,7 @@ SecAudit/
 
 ```bash
 # 1. Clone atau salin proyek
-git clone https://github.com/username/SecAudit.git
+git clone https://github.com/riskimuhamad3829-blip/SecAudit.git
 cd SecAudit
 
 # 2. Jalankan installer otomatis
